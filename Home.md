@@ -1,1 +1,1 @@
-Welcome to the OpenMP.NET wiki!
+Welcome to the DotMP wiki!
