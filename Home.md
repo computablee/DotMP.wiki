@@ -16,6 +16,13 @@ This wiki is separated into "chapters," with the idea that if you have a backgro
 8. The shared memory API
 9. The tasking subsystem and using task-based parallelism
 
+# Installing DotMP
+
+The easiest way to install DotMP is from the NuGet package manager:
+```sh
+dotnet add package DotMP
+```
+
 # Building DotMP from Source
 
 First, clone DotMP and navigate to the source directory:
