@@ -8,7 +8,7 @@ This wiki is separated into "chapters," with the idea that if you have a backgro
 
 1. Creating parallel regions and understanding the fork-join paradigm of DotMP
 2. Data parallelism with parallel for loops
-3. Implementing custom schedulers for parallel for loops.
+3. Implementing custom schedulers for parallel for loops
 4. Other miscellaneous but useful constructs you can use within parallel regions
 5. Helper methods to let you interface with the DotMP runtime
 6. The locking API
