@@ -1,1 +1,1 @@
-DotMP and all resources on this wiki are licensed under LGPL 2.1. The maintainers make no guarantee of accuracy or efficacy in the materials presented in this wiki.
+DotMP and all resources on this wiki are licensed under LGPL 2.1. The maintainers make **no guarantee of accuracy or efficacy** in the materials presented in this wiki.
