@@ -4,7 +4,9 @@ DotMP is a .NET library for efficient parallel programming. It is heavily inspir
 
 # Structure of this Wiki
 
-This wiki is separated into "chapters," with the idea that if you have a background in parallel programming and read the chapters in-order, you should be fluent in DotMP in no time. The chapters are organized as follows:
+This wiki is separated into two sections, and further into chapters, with the idea that if you have a background in parallel programming and read the chapters in-order, you should be fluent in DotMP in no time.
+
+The first section is for DotMP CPU programming, which has been the focus the vast majority of DotMP's lifespan. The CPU chapters are organized as follows:
 
 1. Creating parallel regions and understanding the fork-join paradigm of DotMP
 2. Data parallelism with parallel for loops
@@ -15,6 +17,11 @@ This wiki is separated into "chapters," with the idea that if you have a backgro
 7. The atomics API
 8. The shared memory API
 9. The tasking subsystem and using task-based parallelism
+
+The second section is for DotMP GPU programming, which is an experimental feature that is coming in DotMP v2.0. The GPU chapters are organized as follows:
+
+1. The GPU memory model, moving memory, and accessing memory
+2. Data parallelism with parallel for loops
 
 # Installing DotMP
 
