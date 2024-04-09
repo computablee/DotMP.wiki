@@ -13,7 +13,7 @@ DotMP.Parallel.Critical(id, () =>
 });
 ```
 
-The `id` parameter is a limitation of C#, and those coming from OpenMP will notice this change. DotMP requires an `id` parameter to distinguish between multiple critical regions. **This restriction will be removed in DotMP v2.0.**
+The `id` parameter is a limitation of C#, and those coming from OpenMP will notice this change. DotMP requires an `id` parameter to distinguish between multiple critical regions. **If you use the DotMP v2.0 pre-release versions, you do not have to supply an `id` parameter.**
 
 If this is confusing, all you need to know is that each time you write `Critical` in your code, you should provide it with a **unique** and **constant** identifier as the `id` parameter. This ensures that each critical region is treated as its own individual region.
 
@@ -54,7 +54,7 @@ DotMP.Parallel.Single(id, () =>
 });
 ```
 
-The `id` parameter works the same as in `Parallel.Critical`. **This parameter will be removed in DotMP v2.0.**
+The `id` parameter works the same as in `Parallel.Critical`. **If you use the DotMP v2.0 pre-release versions, you do not have to supply an `id` parameter.**
 
 # Ordered Regions
 
@@ -69,7 +69,7 @@ DotMP.Parallel.Ordered(id, () =>
 });
 ```
 
-The `id` parameter works the same as in `Parallel.Critical`. **This parameter will be removed in DotMP v2.0.**
+The `id` parameter works the same as in `Parallel.Critical`. **If you use the DotMP v2.0 pre-release versions, you do not have to supply an `id` parameter.**
 
 # Sections Regions
 
