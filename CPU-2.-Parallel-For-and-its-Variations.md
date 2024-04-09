@@ -193,7 +193,7 @@ DotMP.Parallel.ParallelForCollapse(bounds, indices =>
 });
 ```
 
-Currently, index calculations are optimized for 2D and 3D collapsed loops. For 4D or higher, the index calculator falls back to a slower method of calculating indices, though as of v1.6.0, index calculations are substantially faster across the board.
+Collapsed for loops saw substantial performance uplift as of v1.6.0. If you are using a version before v1.6.0, you will notice substantial performance degradation using collapsed for loops over simple parallelization of the outermost loop. As of v1.6.0, index calculations are fastest with 2D and 3D indices, but collapsed for loops of any size should consistently outperform prior versions.
 
 As shown, there exists `Parallel.ParallelForCollapse` as a wrapper around `ParallelRegion` and `ForCollapse`. There is also:
 
